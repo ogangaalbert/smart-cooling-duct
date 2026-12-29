@@ -1,0 +1,2 @@
+file,mode,samples,duration_s,t_start_c,t_end_c,t_min_c,t_max_c,t_avg_c,t_std_c,rmse_sp_c,avg_fan_pct,avg_damper_deg
+bench_mode_d_20261229_043811.csv,D,87,174.65,26.00,26.80,25.80,27.80,26.82,0.43,0.93,51.9,38.3

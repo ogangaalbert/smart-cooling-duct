@@ -1,0 +1,20 @@
+# Raw large source media (compressed web-ready copies live in media/photos/ & media/videos/)
+figures/Recording*.mp4
+figures/WhatsApp*.mp4
+figures/WhatsApp*.jpeg
+figures/Smart_Cooling_Duct*.png
+
+# OS / editor / Python
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+*.log
+
+# SolidWorks lock/temp files
+~$*.SLDPRT
+~$*.SLDASM
+~$*.SLDDRW
